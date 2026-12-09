@@ -4,7 +4,7 @@
 [![pkgdown](https://github.com/wfmackey/fplida/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/wfmackey/fplida/actions/workflows/pkgdown.yaml)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 
-`fplida` generates synthetic data with the (broad) structure of Australia's Person Level Integrated Data Asset (PLIDA), and of the Business Longitudinal Analysis Data Environment (BLADE).
+`fplida` generates fake data with the (broad) structure of Australia's Person Level Integrated Data Asset (PLIDA), and of the Business Longitudinal Analysis Data Environment (BLADE).
 
 Write and test your Datalab code before you get to the Datalab. The tables, the file layout, the variable names and the value codes match the published Data Item Lists, so code that runs here has a good chance of running inside the Datalab unchanged.
 
